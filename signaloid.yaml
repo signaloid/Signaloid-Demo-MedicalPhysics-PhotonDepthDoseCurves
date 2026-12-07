@@ -1,0 +1,24 @@
+MinimumCore:
+      Class: C0Pro
+      Microarchitecture: Rome
+      DependencyTracking: Basic
+      MemorySize: 256000
+      Precision: 64
+
+TraceVariables:
+    - File: "main.c"
+      LineNumber: 41
+      Expression: "outputVariables[0:1]"
+
+BenchmarkingVariables:
+    - VariableName: outputVariables[0]
+      VariableDescription: Depth of first photon interaction (cm)
+      OutputObject: Distribution
+      CommandLineArguments: -S 0
+    - VariableName: outputVariables[1]
+      VariableDescription: Total energy deposited per history (MeV)
+      OutputObject: Distribution
+      CommandLineArguments: -S 1
+
+BenchmarkingAllOutputs:
+    - CommandLineArguments: -S 2
